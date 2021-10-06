@@ -1,0 +1,1 @@
+Our set-up for editing ENVO is very similar to that for the Gene Ontology. Please see their wiki to get going: http://wiki.geneontology.org/index.php/Protege5_5_setup_for_GO_Eds#Installing_plugins
